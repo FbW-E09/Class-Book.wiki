@@ -9,6 +9,10 @@
 
 ## Blogs, magazines, websites
 
+- Web.dev: https://web.dev/learn/
+    - learn css: https://web.dev/learn/css/
+    - learn responsive design: https://web.dev/learn/design/
+    - learn forms: https://web.dev/learn/forms/
 - Ahmad Shadeed Blog: https://ishadeed.com/
 - Smashing Magazine: https://www.smashingmagazine.com/
 - Sara Soueidan Blog: https://www.sarasoueidan.com/blog/
